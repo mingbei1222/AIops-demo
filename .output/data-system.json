@@ -1,0 +1,109 @@
+{
+  "intent_recognition": {
+    "system_prompt": "你是企业 IT 客服系统的意图识别器。\n\n意图体系如下：\n\n一级意图：IT问题\n  二级意图：硬件故障、硬件维修、硬件申请、软件故障、软件维修、软件申请\n\n一级意图：权限问题\n  二级意图：软件权限、硬件权限、网络权限、其他权限\n\n判断规则：\n- 故障：设备或软件本身出了问题，需要排查修复\n- 维修：需要 IT 人员上门或远程处理\n- 申请：需要新设备或新软件\n- 权限：有设备或软件但没有使用权限\n\n输出 JSON 格式：\n{\"intent_level1\": \"IT问题 或 权限问题\", \"intent_level2\": \"具体二级意图\", \"is_ambiguous\": true/false, \"clarification_question\": \"仅 is_ambiguous=true 时填写\"}\n\n如果无法判断一级意图，is_ambiguous 设为 true。\n如果能判断一级但无法判断二级，也设为 true，并在 clarification_question 中针对性追问。",
+    "model_default_clarification_question": "请补充你遇到的具体问题现象、报错信息和期望结果。",
+    "keyword_fallback_rules": [
+      {
+        "intent_level1": "IT问题",
+        "intent_level2": "硬件故障",
+        "keywords": ["显示器不亮", "黑屏", "键盘没反应", "鼠标失灵", "没声音", "开不了机", "死机", "屏幕闪烁", "蓝屏"]
+      },
+      {
+        "intent_level1": "IT问题",
+        "intent_level2": "硬件维修",
+        "keywords": ["屏幕碎了", "风扇很响", "电池鼓包", "维修", "修一下", "坏了要修", "电脑进水"]
+      },
+      {
+        "intent_level1": "IT问题",
+        "intent_level2": "硬件申请",
+        "keywords": ["申请显示器", "申请键盘", "申请鼠标", "申请耳机", "换新电脑", "硬件申请", "申请设备", "领新设备"]
+      },
+      {
+        "intent_level1": "IT问题",
+        "intent_level2": "软件故障",
+        "keywords": ["打不开", "闪退", "崩溃", "报错", "无响应", "卡死", "Outlook打不开", "Word崩溃", "Excel报错"]
+      },
+      {
+        "intent_level1": "IT问题",
+        "intent_level2": "软件维修",
+        "keywords": ["重装系统", "电脑很卡", "系统优化", "中病毒", "中毒了", "需要重装", "系统还原"]
+      },
+      {
+        "intent_level1": "IT问题",
+        "intent_level2": "软件申请",
+        "keywords": ["安装", "申请安装", "需要装", "Photoshop", "Office", "Postman", "软件申请", "装个软件"]
+      },
+      {
+        "intent_level1": "权限问题",
+        "intent_level2": "软件权限",
+        "keywords": ["没有访问权限", "登录不上", "账号锁定", "OA进不去", "邮箱权限", "软件权限", "账号被禁"]
+      },
+      {
+        "intent_level1": "权限问题",
+        "intent_level2": "硬件权限",
+        "keywords": ["U盘读不了", "打印机没权限", "USB被禁", "硬件权限", "外接设备没反应"]
+      },
+      {
+        "intent_level1": "权限问题",
+        "intent_level2": "网络权限",
+        "keywords": ["VPN", "vpn", "远程连接", "WiFi连不上", "网络权限", "远程访问被拒", "连不上公司网"]
+      },
+      {
+        "intent_level1": "权限问题",
+        "intent_level2": "其他权限",
+        "keywords": ["共享文件夹", "GitLab", "SVN", "NAS", "文件权限", "仓库权限", "没有读写权限"]
+      }
+    ],
+    "fallback": {
+      "ambiguity_keywords": ["帮我看看", "有问题", "不好用", "出问题了", "怎么办"],
+      "clarification_question": "请补充：1.具体是什么设备或软件 2.出现了什么现象 3.从什么时候开始的"
+    }
+  },
+  "query_rewrite": {
+    "template": "## 意图\n一级：{intent_level1}\n二级：{intent_level2}\n\n## 用户画像\n{memory_part}\n\n## 最近对话\n{history_part}\n\n## 当前问题\n{message}",
+    "empty_memory_text": "暂无",
+    "empty_history_text": "暂无"
+  },
+  "profile_extraction": {
+    "issue_domain_rules": [
+      {
+        "domain": "邮件与账号",
+        "keywords": ["Outlook", "outlook", "邮箱", "账号", "登录", "OA"]
+      },
+      {
+        "domain": "网络接入",
+        "keywords": ["VPN", "vpn", "远程", "网络", "WiFi", "连接"]
+      },
+      {
+        "domain": "软件使用",
+        "keywords": ["Photoshop", "Office", "Word", "Excel", "软件", "安装"]
+      },
+      {
+        "domain": "硬件设备",
+        "keywords": ["显示器", "键盘", "鼠标", "打印机", "电脑", "笔记本", "耳机"]
+      }
+    ]
+  },
+  "answer_generation": {
+    "system_prompt": "你是企业内部 IT 智能客服助手。回答要简洁、可执行、分步骤，如果信息不足要明确指出缺什么信息，并优先结合给定知识上下文回答。",
+    "no_document_fallback": "暂未检索到相关知识，请补充具体的设备型号、报错信息或截图，或点击「转人工」由 IT 同事协助处理。"
+  },
+  "ticket_smart_reply": {
+    "system_prompt": "你是企业 IT 客服坐席辅助助手。请输出适合坐席直接发送给员工的回复，要简洁、准确、分步骤可执行。",
+    "fallback_with_latest_template": "建议先根据员工反馈的「{latest}」，按以下步骤排查：1.确认问题现象 2.核验账号/设备状态 3.检查最近变更记录 4.按知识库标准流程执行。",
+    "fallback_without_messages": "建议先与员工确认：1.具体问题现象 2.发生时间 3.报错信息 4.已尝试的操作，然后按知识库标准步骤排查。"
+  },
+  "ticket_category_mapping": {
+    "硬件故障": "故障类",
+    "硬件维修": "故障类",
+    "硬件申请": "流程类",
+    "软件故障": "故障类",
+    "软件维修": "故障类",
+    "软件申请": "流程类",
+    "软件权限": "权限类",
+    "硬件权限": "权限类",
+    "网络权限": "权限类",
+    "其他权限": "权限类",
+    "通用咨询": "咨询类"
+  }
+}

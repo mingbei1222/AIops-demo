@@ -1,0 +1,5110 @@
+{
+  "version": "2.10",
+  "children": [
+    {
+      "type": "frame",
+      "id": "cJ3WZ",
+      "x": 0,
+      "y": 0,
+      "name": "S1 登录页",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$dark",
+      "children": [
+        {
+          "type": "frame",
+          "id": "I7BHV",
+          "name": "brand",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "$dark",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            80,
+            72
+          ],
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "JU0gS",
+              "name": "brandMark",
+              "gap": 14,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "L1qDH",
+                  "name": "brandDot",
+                  "width": 10,
+                  "height": 10,
+                  "fill": "$primary",
+                  "cornerRadius": 5
+                },
+                {
+                  "type": "text",
+                  "id": "B3j09",
+                  "name": "brandSys",
+                  "fill": "$surface",
+                  "content": "智能客服",
+                  "fontFamily": "Geist",
+                  "fontSize": 13,
+                  "fontWeight": "500",
+                  "letterSpacing": 0.5
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "j9MZE",
+              "name": "brandHeadline",
+              "fill": "$surface",
+              "textGrowth": "fixed-width",
+              "width": 480,
+              "content": "AI 智能客服平台",
+              "lineHeight": 1.1,
+              "fontFamily": "Geist",
+              "fontSize": 56,
+              "fontWeight": "700",
+              "letterSpacing": -2.24
+            },
+            {
+              "type": "text",
+              "id": "fIUQk",
+              "name": "brandBody",
+              "fill": "$text-secondary",
+              "textGrowth": "fixed-width",
+              "width": 400,
+              "content": "AI 驱动的智能客服平台，让每一个问题\n都能得到及时、准确的解答。",
+              "lineHeight": 1.6,
+              "fontFamily": "Inter",
+              "fontSize": 15,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "yFNZ1",
+              "name": "brandFooter",
+              "gap": 12,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "3MxnS",
+                  "name": "bfDot1",
+                  "fill": "$primary",
+                  "width": 7,
+                  "height": 7
+                },
+                {
+                  "type": "ellipse",
+                  "id": "wOJAv",
+                  "name": "bfDot2",
+                  "opacity": 0.5,
+                  "fill": "$border-strong",
+                  "width": 7,
+                  "height": 7
+                },
+                {
+                  "type": "ellipse",
+                  "id": "3D950",
+                  "name": "bfDot3",
+                  "opacity": 0.3,
+                  "fill": "$border-strong",
+                  "width": 7,
+                  "height": 7
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "UVZ2s",
+          "name": "formSide",
+          "width": 520,
+          "height": "fill_container",
+          "fill": "$surface",
+          "layout": "vertical",
+          "padding": 64,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "6xrlW",
+              "name": "formWrap",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 40,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "VHLmD",
+                  "name": "formHead",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZtO1E",
+                      "name": "formHello",
+                      "fill": "$text-primary",
+                      "content": "欢迎回来",
+                      "fontFamily": "Geist",
+                      "fontSize": 30,
+                      "fontWeight": "700",
+                      "letterSpacing": -1.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "IHrGE",
+                      "name": "formSub",
+                      "fill": "$text-secondary",
+                      "content": "登录以继续使用智能客服平台",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "mssaF",
+                  "name": "tabRow",
+                  "width": "fill_container",
+                  "height": 38,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "BOtg3",
+                      "name": "tabAct",
+                      "width": 72,
+                      "height": "fill_container",
+                      "stroke": {
+                        "thickness": {
+                          "bottom": 2
+                        },
+                        "fill": "$text-primary"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "idqDz",
+                          "name": "tabActT",
+                          "fill": "$text-primary",
+                          "content": "登录",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zxL4W",
+                      "name": "tabInact",
+                      "width": 72,
+                      "height": "fill_container",
+                      "stroke": {
+                        "thickness": {
+                          "bottom": 1
+                        },
+                        "fill": "$border"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DTRaD",
+                          "name": "tabInactT",
+                          "fill": "$text-secondary",
+                          "content": "注册",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cgbWg",
+                  "name": "fields",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wayxv",
+                      "name": "uf",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T1L9K",
+                          "name": "ulbl",
+                          "fill": "$text-primary",
+                          "content": "用户名",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xDLEZ",
+                          "name": "uinput",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$surface",
+                          "cornerRadius": 10,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "1wdi7",
+                              "name": "uph",
+                              "fill": "$text-tertiary",
+                              "content": "请输入用户名",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BFMWC",
+                      "name": "pf",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "lOte6",
+                          "name": "plbl",
+                          "fill": "$text-primary",
+                          "content": "密码",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "BB446",
+                          "name": "pinput",
+                          "width": "fill_container",
+                          "height": 48,
+                          "fill": "$surface",
+                          "cornerRadius": 10,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "padding": [
+                            0,
+                            14
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "qA5i3",
+                              "name": "pph",
+                              "fill": "$text-tertiary",
+                              "content": "请输入密码",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zGspy",
+                  "name": "loginBtn",
+                  "width": "fill_container",
+                  "height": 52,
+                  "fill": "$primary",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GoDIN",
+                      "name": "loginBtnT",
+                      "fill": "#FFFFFF",
+                      "content": "登录",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "cmvM4",
+                  "name": "formHint",
+                  "width": "fill_container",
+                  "gap": 4,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ufleg",
+                      "name": "hintA",
+                      "fill": "$text-secondary",
+                      "content": "没有账号？",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "7wZB6",
+                      "name": "hintB",
+                      "fill": "$primary",
+                      "content": "创建账号",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "InxMy",
+      "x": 0,
+      "y": 1000,
+      "name": "S2 员工端",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$surface",
+      "children": [
+        {
+          "type": "frame",
+          "id": "o5dN8",
+          "name": "左栏",
+          "width": 280,
+          "height": "fill_container",
+          "fill": "$surface2",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "NWXbc",
+              "name": "sbH",
+              "width": "fill_container",
+              "height": 52,
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FUZzN",
+                  "name": "sbLogo",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DkFtq",
+                      "name": "sbDot",
+                      "width": 22,
+                      "height": 22,
+                      "fill": "$primary",
+                      "cornerRadius": 11,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "1467Z",
+                          "name": "sbDotT",
+                          "fill": "#FFFFFF",
+                          "content": "CS",
+                          "fontFamily": "Geist",
+                          "fontSize": 9,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "PQHYJ",
+                      "name": "sbName",
+                      "fill": "$text-primary",
+                      "content": "张三",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "IwE0z",
+                  "name": "sbLogout",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "log-out",
+                  "iconFontFamily": "lucide",
+                  "fill": "$text-secondary"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "1F6ex",
+              "name": "sbSearch",
+              "width": "fill_container",
+              "padding": [
+                0,
+                12,
+                8,
+                12
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "nuHD8",
+                  "name": "sbSBox",
+                  "width": "fill_container",
+                  "height": 34,
+                  "fill": "$border",
+                  "cornerRadius": 9,
+                  "gap": 6,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "fqVoT",
+                      "name": "sbSIcon",
+                      "width": 13,
+                      "height": 13,
+                      "iconFontName": "search",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "M4vof",
+                      "name": "sbSPh",
+                      "fill": "$text-secondary",
+                      "content": "搜索",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ajbBs",
+              "name": "newBtn2",
+              "width": "fill_container",
+              "padding": [
+                0,
+                12,
+                10,
+                12
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "wnW0R",
+                  "name": "nb2Inner",
+                  "width": "fill_container",
+                  "height": 36,
+                  "fill": "$primary",
+                  "cornerRadius": 9,
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "NysSJ",
+                      "name": "nb2Icon",
+                      "width": 15,
+                      "height": 15,
+                      "iconFontName": "plus",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "leHFG",
+                      "name": "nb2T",
+                      "fill": "#FFFFFF",
+                      "content": "新建对话",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "OCkoR",
+              "name": "convList2",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "CXlIx",
+                  "name": "cv1",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": {
+                    "thickness": 0,
+                    "fill": "$border"
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    10,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sL3sy",
+                      "name": "cv1T",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GW90N",
+                          "name": "cv1Title",
+                          "fill": "$text-primary",
+                          "content": "电脑无法连接打印机怎么办",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "J3zu1",
+                          "name": "cv1Time",
+                          "fill": "$text-tertiary",
+                          "content": "10:32",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "ldPTj",
+                      "name": "cv1Msg",
+                      "fill": "$text-secondary",
+                      "content": "您好，请问打印机型号是...",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "hxdrU",
+                      "name": "cv1StatusRow",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "0S7po",
+                          "name": "cv1Dot",
+                          "fill": "$success",
+                          "width": 6,
+                          "height": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "LEB8g",
+                          "name": "cv1St",
+                          "fill": "$success",
+                          "content": "对话中",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GczIs",
+                  "name": "cv2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    10,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "NnWsG",
+                      "name": "cv2T",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jIxJw",
+                          "name": "cv2Title",
+                          "fill": "$text-primary",
+                          "content": "请假流程审批在哪里操作",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "7GBYu",
+                          "name": "cv2Time",
+                          "fill": "$text-tertiary",
+                          "content": "昨天",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "Dlrlr",
+                      "name": "cv2Msg",
+                      "fill": "$text-secondary",
+                      "content": "您可以在 OA 系统中...",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CoXu8",
+                      "name": "cv2StatusRow",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "X8A0u",
+                          "name": "cv2Dot",
+                          "fill": "$text-tertiary",
+                          "width": 6,
+                          "height": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "Ap7Br",
+                          "name": "cv2St",
+                          "fill": "$text-secondary",
+                          "content": "已结束",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "htcjm",
+                  "name": "cv3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    10,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n55c9",
+                      "name": "cv3T",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hSeJf",
+                          "name": "cv3Title",
+                          "fill": "$text-primary",
+                          "content": "VPN 连接失败怎么解决",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vJK4R",
+                          "name": "cv3Time",
+                          "fill": "$text-tertiary",
+                          "content": "前天",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "zZT7d",
+                      "name": "cv3Msg",
+                      "fill": "$text-secondary",
+                      "content": "已为您创建工单进入处理...",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "i3owi",
+                      "name": "cv3StatusRow",
+                      "gap": 4,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "QPuL4",
+                          "name": "cv3Dot",
+                          "fill": "$warning",
+                          "width": 6,
+                          "height": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "a2yoI",
+                          "name": "cv3St",
+                          "fill": "$warning",
+                          "content": "已转人工",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "j8Xtc",
+          "name": "聊天区",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "$surface",
+          "stroke": {
+            "thickness": {
+              "left": 1
+            },
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "oMDmE",
+              "name": "chatHdr",
+              "width": "fill_container",
+              "fill": "$surface",
+              "stroke": {
+                "thickness": {
+                  "bottom": 1
+                },
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 2,
+              "padding": [
+                18,
+                24
+              ],
+              "children": [
+                {
+                  "type": "text",
+                  "id": "l01Q4",
+                  "name": "chatHTitle",
+                  "fill": "$text-primary",
+                  "content": "电脑无法连接打印机怎么办",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                },
+                {
+                  "type": "frame",
+                  "id": "BfGX3",
+                  "name": "chatHSub",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "ellipse",
+                      "id": "AFDRP",
+                      "name": "chatHDot",
+                      "fill": "$success",
+                      "width": 7,
+                      "height": 7
+                    },
+                    {
+                      "type": "text",
+                      "id": "a5Qg8",
+                      "name": "chatHSt",
+                      "fill": "$text-secondary",
+                      "content": "AI 对话中",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "9y3iF",
+              "name": "msgArea2",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$bg",
+              "layout": "vertical",
+              "gap": 20,
+              "padding": [
+                28,
+                40
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "u6PxL",
+                  "name": "uMsg",
+                  "width": "fill_container",
+                  "justifyContent": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2tQop",
+                      "name": "uBubble",
+                      "fill": "$primary",
+                      "cornerRadius": 18,
+                      "layout": "vertical",
+                      "padding": [
+                        11,
+                        16
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GwsVY",
+                          "name": "uBText",
+                          "fill": "#FFFFFF",
+                          "textGrowth": "fixed-width",
+                          "width": 280,
+                          "content": "电脑无法连接打印机怎么办？",
+                          "fontFamily": "Inter",
+                          "fontSize": 15,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "zga3c",
+                  "name": "aiRow",
+                  "width": "fill_container",
+                  "gap": 10,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "jZyY2",
+                      "name": "aiAva",
+                      "width": 30,
+                      "height": 30,
+                      "fill": "$primary",
+                      "cornerRadius": 15,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "e7BUW",
+                          "name": "aiAvaT",
+                          "fill": "#FFFFFF",
+                          "content": "AI",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "l9jiB",
+                      "name": "aiBub2",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "mdtfe",
+                          "name": "aiBubble2",
+                          "fill": "$ai-bubble",
+                          "cornerRadius": 18,
+                          "layout": "vertical",
+                          "padding": [
+                            11,
+                            16
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "A20R8",
+                              "name": "aiBText2",
+                              "fill": "$text-primary",
+                              "textGrowth": "fixed-width",
+                              "width": 380,
+                              "content": "根据知识库信息，您可以按以下步骤操作：\n\n1. 检查打印机电源是否开启\n2. 确认 USB 线连接是否牢固\n3. 在控制面板重新添加设备",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "y9rrg",
+                          "name": "refCard2",
+                          "height": 34,
+                          "fill": "$surface",
+                          "cornerRadius": 8,
+                          "stroke": {
+                            "thickness": 1,
+                            "fill": "$border"
+                          },
+                          "gap": 6,
+                          "padding": [
+                            0,
+                            12
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "bDjqD",
+                              "name": "rIcon2",
+                              "width": 13,
+                              "height": 13,
+                              "iconFontName": "file-text",
+                              "iconFontFamily": "lucide",
+                              "fill": "$text-secondary"
+                            },
+                            {
+                              "type": "text",
+                              "id": "X54py",
+                              "name": "rText2",
+                              "fill": "$text-secondary",
+                              "content": "IT 设备指南 > 打印机故障排除",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "LWOT1",
+              "name": "inputBar2",
+              "width": "fill_container",
+              "fill": "$surface",
+              "stroke": {
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "$border"
+              },
+              "gap": 10,
+              "padding": [
+                14,
+                24
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fbHp4",
+                  "name": "inputBox2",
+                  "width": "fill_container",
+                  "height": 44,
+                  "fill": "$bg",
+                  "cornerRadius": 22,
+                  "padding": [
+                    0,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "gUdrl",
+                      "name": "inputPh2",
+                      "fill": "$text-tertiary",
+                      "content": "输入您的问题...",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jNITK",
+                  "name": "endBtn2",
+                  "height": 36,
+                  "fill": "$surface",
+                  "cornerRadius": 18,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "gap": 5,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CnDZW",
+                      "name": "endT2",
+                      "fill": "$text-secondary",
+                      "content": "结束对话",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "1xGQH",
+                  "name": "transBtn2",
+                  "height": 36,
+                  "fill": "$surface",
+                  "cornerRadius": 18,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "gap": 5,
+                  "padding": [
+                    0,
+                    14
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OZSpd",
+                      "name": "transT2",
+                      "fill": "$warning",
+                      "content": "转人工",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lXcBF",
+                  "name": "send2",
+                  "width": 40,
+                  "height": 40,
+                  "fill": "$primary",
+                  "cornerRadius": 20,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "KeqHn",
+                      "name": "sen2I",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "arrow-up",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "0CGN5",
+      "x": 0,
+      "y": 2000,
+      "name": "S3 坐席端",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$surface",
+      "children": [
+        {
+          "type": "frame",
+          "id": "K6vcs",
+          "name": "lcol",
+          "width": 260,
+          "height": "fill_container",
+          "fill": "$surface2",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "89Pv5",
+              "name": "lcH",
+              "width": "fill_container",
+              "height": 52,
+              "padding": [
+                0,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "4t2fs",
+                  "name": "lcLogo",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "dh2Bp",
+                      "name": "lcDot",
+                      "width": 22,
+                      "height": 22,
+                      "fill": "$primary",
+                      "cornerRadius": 11,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "9MXa7",
+                          "name": "lcDotT",
+                          "fill": "#FFFFFF",
+                          "content": "CS",
+                          "fontFamily": "Geist",
+                          "fontSize": 9,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "BIEFe",
+                      "name": "lcName",
+                      "fill": "$text-primary",
+                      "content": "王坐席",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon_font",
+                  "id": "WltVM",
+                  "name": "lcOut",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "log-out",
+                  "iconFontFamily": "lucide",
+                  "fill": "$text-secondary"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "WCvkf",
+              "name": "lcTabs",
+              "width": "fill_container",
+              "height": 36,
+              "gap": 4,
+              "padding": [
+                0,
+                12
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dyWIK",
+                  "name": "tb1A",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 7,
+                  "gap": 4,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QJYD7",
+                      "name": "tb1AT",
+                      "fill": "$text-primary",
+                      "content": "待处理",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ctri5",
+                      "name": "tb1ABadge",
+                      "width": 18,
+                      "height": 18,
+                      "fill": "$error",
+                      "cornerRadius": 9,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Sseqr",
+                          "name": "tb1ABadgeT",
+                          "fill": "#FFFFFF",
+                          "content": "3",
+                          "fontFamily": "Inter",
+                          "fontSize": 9,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VtVXM",
+                  "name": "tb2A",
+                  "height": "fill_container",
+                  "cornerRadius": 7,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5NGIN",
+                      "name": "tb2AT",
+                      "fill": "$text-secondary",
+                      "content": "处理中",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "yyAFs",
+                  "name": "tb3A",
+                  "height": "fill_container",
+                  "cornerRadius": 7,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wMSkN",
+                      "name": "tb3AT",
+                      "fill": "$text-secondary",
+                      "content": "已结束",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fJEnO",
+              "name": "lcList",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "padding": [
+                4,
+                0
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "EgxRs",
+                  "name": "tk1A",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": {
+                    "thickness": {
+                      "left": 3
+                    },
+                    "fill": "$primary"
+                  },
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "0YSH2",
+                      "name": "tk1AT",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "G8lyr",
+                          "name": "tk1AId",
+                          "fill": "$text-secondary",
+                          "content": "#20260411001",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "ffUQp",
+                          "name": "tk1ATime",
+                          "fill": "$text-tertiary",
+                          "content": "10:32",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "avRDM",
+                      "name": "tk1AName",
+                      "fill": "$text-primary",
+                      "content": "张三",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "TXfoV",
+                      "name": "tk1AMsg",
+                      "fill": "$text-secondary",
+                      "content": "电脑无法连接打印机",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "YTCle",
+                  "name": "tk2A",
+                  "width": "fill_container",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "gap": 4,
+                  "padding": [
+                    10,
+                    12
+                  ],
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "1zrP5",
+                      "name": "tk2AT",
+                      "width": "fill_container",
+                      "justifyContent": "space_between",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qc2em",
+                          "name": "tk2AId",
+                          "fill": "$text-secondary",
+                          "content": "#20260411002",
+                          "fontFamily": "Geist",
+                          "fontSize": 10,
+                          "fontWeight": "500"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DeQgh",
+                          "name": "tk2ATime",
+                          "fill": "$text-tertiary",
+                          "content": "09:45",
+                          "fontFamily": "Inter",
+                          "fontSize": 10,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "WIggq",
+                      "name": "tk2AName",
+                      "fill": "$text-primary",
+                      "content": "李四",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "oOdUp",
+                      "name": "tk2AMsg",
+                      "fill": "$text-secondary",
+                      "content": "VPN 连接失败无法访问内网",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RdGdh",
+          "name": "mcol",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "$surface",
+          "stroke": {
+            "thickness": {
+              "right": 1,
+              "left": 1
+            },
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "elIsM",
+              "name": "mcH",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "$surface",
+              "stroke": {
+                "thickness": {
+                  "bottom": 1
+                },
+                "fill": "$border"
+              },
+              "padding": [
+                0,
+                24
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kaP2p",
+                  "name": "mcInfo",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "K8CYp",
+                      "name": "mcName",
+                      "fill": "$text-primary",
+                      "content": "张三",
+                      "fontFamily": "Inter",
+                      "fontSize": 15,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9y2Il",
+                      "name": "mcIdRow",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "LNDjz",
+                          "name": "mcId",
+                          "fill": "$text-secondary",
+                          "content": "#20260411001",
+                          "fontFamily": "Geist",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "57lf7",
+                          "name": "mcStatus",
+                          "gap": 4,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "tCons",
+                              "name": "mcSDot",
+                              "fill": "$warning",
+                              "width": 6,
+                              "height": 6
+                            },
+                            {
+                              "type": "text",
+                              "id": "vkcl0",
+                              "name": "mcSText",
+                              "fill": "$warning",
+                              "content": "待处理",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "rTp04",
+                  "name": "mcBtns",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9PSzu",
+                      "name": "btnAcc",
+                      "height": 36,
+                      "fill": "$primary",
+                      "cornerRadius": 18,
+                      "padding": [
+                        0,
+                        18
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "XlZey",
+                          "name": "btnAccT",
+                          "fill": "#FFFFFF",
+                          "content": "接单",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sToam",
+                      "name": "btnClose",
+                      "height": 36,
+                      "fill": "$surface",
+                      "cornerRadius": 18,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$border"
+                      },
+                      "padding": [
+                        0,
+                        18
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "vHvZK",
+                          "name": "btnCloseT",
+                          "fill": "$text-secondary",
+                          "content": "结束工单",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Mpv1G",
+              "name": "mcMsg",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$bg",
+              "layout": "vertical",
+              "gap": 18,
+              "padding": [
+                24,
+                32
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qZVYm",
+                  "name": "empB",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "sfujl",
+                      "name": "empAv",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "$primary",
+                      "cornerRadius": 14,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Z66Js",
+                          "name": "empAvT",
+                          "fill": "#FFFFFF",
+                          "content": "张",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7u3jw",
+                      "name": "empBub",
+                      "fill": "$primary",
+                      "cornerRadius": 16,
+                      "padding": [
+                        10,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "L71Wx",
+                          "name": "empBubT",
+                          "fill": "#FFFFFF",
+                          "textGrowth": "fixed-width",
+                          "width": 280,
+                          "content": "电脑无法连接打印机怎么办？",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "imejX",
+                  "name": "aiBR",
+                  "width": "fill_container",
+                  "gap": 8,
+                  "alignItems": "end",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "KZAEI",
+                      "name": "aiAv2",
+                      "width": 28,
+                      "height": 28,
+                      "fill": "$ai-bubble",
+                      "cornerRadius": 14,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "VBFjl",
+                          "name": "aiAv2T",
+                          "fill": "$text-secondary",
+                          "content": "AI",
+                          "fontFamily": "Geist",
+                          "fontSize": 9,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "TfNqi",
+                      "name": "aiBub3",
+                      "fill": "$ai-bubble",
+                      "cornerRadius": 16,
+                      "padding": [
+                        10,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uUZVe",
+                          "name": "aiBub3T",
+                          "fill": "$text-primary",
+                          "textGrowth": "fixed-width",
+                          "width": 360,
+                          "content": "根据知识库，建议检查打印机 USB 连接和 Print Spooler 服务...",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "8XVVv",
+              "name": "mcInput",
+              "width": "fill_container",
+              "fill": "$surface",
+              "stroke": {
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "$border"
+              },
+              "gap": 10,
+              "padding": [
+                12,
+                24
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "FmzQn",
+                  "name": "mcIBox",
+                  "width": "fill_container",
+                  "height": 42,
+                  "fill": "$bg",
+                  "cornerRadius": 21,
+                  "padding": [
+                    0,
+                    18
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "MY6d0",
+                      "name": "mcIPh",
+                      "fill": "$text-tertiary",
+                      "content": "回复员工...",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "dfXy9",
+                  "name": "mcSend",
+                  "width": 38,
+                  "height": 38,
+                  "fill": "$primary",
+                  "cornerRadius": 19,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "F4htk",
+                      "name": "mcSendI",
+                      "width": 17,
+                      "height": 17,
+                      "iconFontName": "arrow-up",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "9lsAY",
+          "name": "rcol",
+          "width": 300,
+          "height": "fill_container",
+          "fill": "$surface2",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "7Zf3T",
+              "name": "rcH",
+              "width": "fill_container",
+              "height": 52,
+              "padding": [
+                0,
+                16
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Kc4YL",
+                  "name": "rcTab1",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 7,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "GjjiZ",
+                      "name": "rcTab1T",
+                      "fill": "$text-primary",
+                      "content": "AI 辅助",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "8xWD0",
+                  "name": "rcTab2",
+                  "height": "fill_container",
+                  "cornerRadius": 7,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "mq7oZ",
+                      "name": "rcTab2T",
+                      "fill": "$text-secondary",
+                      "content": "填单分类",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "40vFK",
+                  "name": "rcTab3",
+                  "height": "fill_container",
+                  "cornerRadius": 7,
+                  "padding": [
+                    0,
+                    10
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "I68Xu",
+                      "name": "rcTab3T",
+                      "fill": "$text-secondary",
+                      "content": "用户信息",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "HTQsD",
+              "name": "rcBody",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "96VMI",
+                  "name": "aiGetBtn3",
+                  "width": "fill_container",
+                  "height": 40,
+                  "fill": "$primary",
+                  "cornerRadius": 10,
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "jPJNP",
+                      "name": "aiGetI3",
+                      "width": 15,
+                      "height": 15,
+                      "iconFontName": "sparkles",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "vWIcK",
+                      "name": "aiGetT3",
+                      "fill": "#FFFFFF",
+                      "content": "获取 AI 建议",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jYtwE",
+                  "name": "aiSug3",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Oo18J",
+                      "name": "aiSugL",
+                      "fill": "$text-secondary",
+                      "content": "AI 建议回复",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "4ngbA",
+                      "name": "aiSugC",
+                      "fill": "$text-primary",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "建议指引员工按以下步骤操作：\n\n1. 检查打印机 USB 连接\n2. 重启 Print Spooler 服务\n3. 在控制面板重新添加打印机",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "tIqGJ",
+                  "name": "adoptBtn3",
+                  "width": "fill_container",
+                  "height": 38,
+                  "fill": "$surface",
+                  "cornerRadius": 10,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "gap": 6,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "1K0fO",
+                      "name": "adoptI3",
+                      "width": 13,
+                      "height": 13,
+                      "iconFontName": "copy",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "amfB2",
+                      "name": "adoptT3",
+                      "fill": "$primary",
+                      "content": "采用此建议",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "u8Hqs",
+      "x": 0,
+      "y": 3000,
+      "name": "S4 知识库",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$bg",
+      "children": [
+        {
+          "type": "frame",
+          "id": "1Ucs2",
+          "name": "aside4",
+          "width": 240,
+          "height": "fill_container",
+          "fill": "$surface",
+          "stroke": {
+            "thickness": {
+              "right": 1
+            },
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "NCMWt",
+              "name": "as4Top",
+              "width": "fill_container",
+              "height": 52,
+              "gap": 8,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ctHd5",
+                  "name": "as4LogoCirc",
+                  "width": 26,
+                  "height": 26,
+                  "fill": "$primary",
+                  "cornerRadius": 13,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D2uU0",
+                      "name": "as4LogoT",
+                      "fill": "#FFFFFF",
+                      "content": "CS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "x2Vp3",
+                  "name": "as4SysName",
+                  "fill": "$text-primary",
+                  "content": "智能客服",
+                  "fontFamily": "Geist",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "CiERF",
+              "name": "as4Nav",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "padding": [
+                8,
+                12
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "QxiH3",
+                  "name": "nav4i1",
+                  "width": "fill_container",
+                  "height": 38,
+                  "fill": "$primary-surface",
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "xvjYA",
+                      "name": "n4i1Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "book-open",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aVm76",
+                      "name": "n4i1T",
+                      "fill": "$primary",
+                      "content": "知识库",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r7atW",
+                  "name": "nav4i2",
+                  "width": "fill_container",
+                  "height": 38,
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "MRSYi",
+                      "name": "n4i2Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "users",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "9kYpU",
+                      "name": "n4i2T",
+                      "fill": "$text-secondary",
+                      "content": "用户管理",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IgD72",
+                  "name": "nav4i3",
+                  "width": "fill_container",
+                  "height": 38,
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "fV0fT",
+                      "name": "n4i3Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "chart-bar",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "KzgFy",
+                      "name": "n4i3T",
+                      "fill": "$text-secondary",
+                      "content": "数据统计",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Q55YY",
+              "name": "as4Bot",
+              "width": "fill_container",
+              "height": 52,
+              "stroke": {
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "$border"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BMVJt",
+                  "name": "as4BotName",
+                  "fill": "$text-primary",
+                  "content": "admin",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "aQtdo",
+                  "name": "as4BotOut",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "log-out",
+                  "iconFontFamily": "lucide",
+                  "fill": "$text-secondary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "gYRF3",
+          "name": "main4",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            40,
+            48
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "CBD3t",
+              "name": "m4TitleRow",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "ZhwOk",
+                  "name": "m4Title",
+                  "fill": "$text-primary",
+                  "content": "知识库",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.12
+                },
+                {
+                  "type": "text",
+                  "id": "8xj2F",
+                  "name": "m4Sub",
+                  "fill": "$text-secondary",
+                  "content": "2 个文件已入库",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "hJdfj",
+              "name": "upZone",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "stroke": {
+                "thickness": 1,
+                "fill": "$border"
+              },
+              "layout": "vertical",
+              "gap": 8,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "MwY2u",
+                  "name": "upIcon",
+                  "width": 28,
+                  "height": 28,
+                  "iconFontName": "cloud-upload",
+                  "iconFontFamily": "lucide",
+                  "fill": "$text-secondary"
+                },
+                {
+                  "type": "text",
+                  "id": "kV1AS",
+                  "name": "upText",
+                  "fill": "$text-secondary",
+                  "content": "拖拽 MD 文件至此，或点击选择",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "q8WDb",
+              "name": "table4",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "kqkZf",
+                  "name": "thead4",
+                  "width": "fill_container",
+                  "height": 40,
+                  "fill": "$surface",
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "FNKpi",
+                      "name": "th4A",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "ZKUns",
+                          "name": "th4AT",
+                          "fill": "$text-secondary",
+                          "content": "文件名",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "9I0Ft",
+                      "name": "th4B",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "zPaBY",
+                          "name": "th4BT",
+                          "fill": "$text-secondary",
+                          "content": "上传时间",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "VynoH",
+                      "name": "th4C",
+                      "width": 80,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MjVYN",
+                          "name": "th4CT",
+                          "fill": "$text-secondary",
+                          "content": "切片数",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CTkkZ",
+                      "name": "th4D",
+                      "width": 220,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MlmGp",
+                          "name": "th4DT",
+                          "fill": "$text-secondary",
+                          "content": "入库状态",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Fdpw9",
+                      "name": "th4E",
+                      "width": 60,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nCkBF",
+                          "name": "th4ET",
+                          "fill": "$text-secondary",
+                          "content": "操作",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "nQUwE",
+                  "name": "tr4A",
+                  "width": "fill_container",
+                  "height": 52,
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "6mXVn",
+                      "name": "tr4A1",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "iaOH0",
+                          "name": "tr4A1Icon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "file-text",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QQexT",
+                          "name": "tr4A1T",
+                          "fill": "$text-primary",
+                          "content": "IT设备指南.md",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xscLv",
+                      "name": "tr4A2",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kY4gK",
+                          "name": "tr4A2T",
+                          "fill": "$text-secondary",
+                          "content": "2026-04-10 14:30",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "obE8O",
+                      "name": "tr4A3",
+                      "width": 80,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "aaxIg",
+                          "name": "tr4A3T",
+                          "fill": "$text-primary",
+                          "content": "24",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "LXpM8",
+                      "name": "tr4A4",
+                      "width": 220,
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XLDYl",
+                          "name": "s4g1",
+                          "height": 22,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "1qZhK",
+                              "name": "s4g1T",
+                              "fill": "#16A34A",
+                              "content": "✓ 向量",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "0XI4P",
+                          "name": "s4g2",
+                          "height": 22,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9qo8W",
+                              "name": "s4g2T",
+                              "fill": "#16A34A",
+                              "content": "✓ 关键词",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "bkTeT",
+                          "name": "s4g3",
+                          "height": 22,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jLRBB",
+                              "name": "s4g3T",
+                              "fill": "#16A34A",
+                              "content": "✓ 元数据",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "0qMAL",
+                          "name": "s4g4",
+                          "height": 22,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "lhIEY",
+                              "name": "s4g4T",
+                              "fill": "#16A34A",
+                              "content": "✓ QA",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EzVd1",
+                      "name": "tr4A5",
+                      "width": 60,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xeolZ",
+                          "name": "tr4A5T",
+                          "fill": "$error",
+                          "content": "删除",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "L77qE",
+                  "name": "tr4B",
+                  "width": "fill_container",
+                  "height": 52,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tCJDy",
+                      "name": "tr4B1",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "0QojV",
+                          "name": "tr4B1Icon",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "file-text",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-secondary"
+                        },
+                        {
+                          "type": "text",
+                          "id": "xyrqI",
+                          "name": "tr4B1T",
+                          "fill": "$text-primary",
+                          "content": "HR政策手册.md",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "UzIrM",
+                      "name": "tr4B2",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MCkrX",
+                          "name": "tr4B2T",
+                          "fill": "$text-secondary",
+                          "content": "2026-04-11 09:15",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PIWQH",
+                      "name": "tr4B3",
+                      "width": 80,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "JSPrd",
+                          "name": "tr4B3T",
+                          "fill": "$text-primary",
+                          "content": "18",
+                          "fontFamily": "Geist",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "0BR1g",
+                      "name": "tr4B4",
+                      "width": 220,
+                      "height": "fill_container",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "vL1Vi",
+                          "name": "s4b1",
+                          "height": 22,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "GuJyO",
+                              "name": "s4b1T",
+                              "fill": "#16A34A",
+                              "content": "✓ 向量",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "5PORE",
+                          "name": "s4b2",
+                          "height": 22,
+                          "fill": "#DCFCE7",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9kiwg",
+                              "name": "s4b2T",
+                              "fill": "#16A34A",
+                              "content": "✓ 关键词",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JlhJp",
+                          "name": "s4b3",
+                          "height": 22,
+                          "fill": "#FEF9C3",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uzETG",
+                              "name": "s4b3T",
+                              "fill": "#CA8A04",
+                              "content": "运行中…",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "cLR3p",
+                      "name": "tr4B5",
+                      "width": 60,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5G2X2",
+                          "name": "tr4B5T",
+                          "fill": "$error",
+                          "content": "删除",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "OV10L",
+      "x": 0,
+      "y": 4000,
+      "name": "S5 用户管理",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$bg",
+      "children": [
+        {
+          "type": "frame",
+          "id": "6rP9a",
+          "name": "aside5",
+          "width": 240,
+          "height": "fill_container",
+          "fill": "$surface",
+          "stroke": {
+            "thickness": {
+              "right": 1
+            },
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "35eMB",
+              "name": "as4Top",
+              "width": "fill_container",
+              "height": 52,
+              "gap": 8,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KauHz",
+                  "name": "as4LogoCirc",
+                  "width": 26,
+                  "height": 26,
+                  "fill": "$primary",
+                  "cornerRadius": 13,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "lkoBt",
+                      "name": "as4LogoT",
+                      "fill": "#FFFFFF",
+                      "content": "CS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "O48s3",
+                  "name": "as4SysName",
+                  "fill": "$text-primary",
+                  "content": "智能客服",
+                  "fontFamily": "Geist",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "l2QSZ",
+              "name": "as4Nav",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "padding": [
+                8,
+                12
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "y7jAY",
+                  "name": "nav4i1",
+                  "width": "fill_container",
+                  "height": 38,
+                  "fill": "$surface",
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "wVMdn",
+                      "name": "n4i1Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "book-open",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "haiW3",
+                      "name": "n4i1T",
+                      "fill": "$text-secondary",
+                      "content": "知识库",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "sHOT1",
+                  "name": "nav4i2",
+                  "width": "fill_container",
+                  "height": 38,
+                  "fill": "$primary-surface",
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "24bbQ",
+                      "name": "n4i2Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "users",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ng4BK",
+                      "name": "n4i2T",
+                      "fill": "$primary",
+                      "content": "用户管理",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "e50Aj",
+                  "name": "nav4i3",
+                  "width": "fill_container",
+                  "height": 38,
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "wH1Wh",
+                      "name": "n4i3Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "chart-bar",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "3sjGW",
+                      "name": "n4i3T",
+                      "fill": "$text-secondary",
+                      "content": "数据统计",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "5if69",
+              "name": "as4Bot",
+              "width": "fill_container",
+              "height": 52,
+              "stroke": {
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "$border"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "BkTGL",
+                  "name": "as4BotName",
+                  "fill": "$text-primary",
+                  "content": "admin",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "fRBQq",
+                  "name": "as4BotOut",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "log-out",
+                  "iconFontFamily": "lucide",
+                  "fill": "$text-secondary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "5HSjs",
+          "name": "main5",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            40,
+            48
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "mAQ4F",
+              "name": "m5Bar",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YBIUv",
+                  "name": "m5Title",
+                  "fill": "$text-primary",
+                  "content": "用户管理",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.12
+                },
+                {
+                  "type": "frame",
+                  "id": "X3N0s",
+                  "name": "m5Actions",
+                  "gap": 10,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Wimzm",
+                      "name": "m5Filter",
+                      "height": 36,
+                      "fill": "$surface",
+                      "cornerRadius": 9,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "$border"
+                      },
+                      "gap": 6,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "hFrAn",
+                          "name": "m5FT",
+                          "fill": "$text-secondary",
+                          "content": "全部角色",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "LX7yM",
+                          "name": "m5FI",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "chevron-down",
+                          "iconFontFamily": "lucide",
+                          "fill": "$text-secondary"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zdYnT",
+                      "name": "m5Create",
+                      "height": 36,
+                      "fill": "$primary",
+                      "cornerRadius": 9,
+                      "gap": 6,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "AcS3j",
+                          "name": "m5CI",
+                          "width": 14,
+                          "height": 14,
+                          "iconFontName": "plus",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Zs7L6",
+                          "name": "m5CT",
+                          "fill": "#FFFFFF",
+                          "content": "创建用户",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "otvnA",
+              "name": "table5",
+              "clip": true,
+              "width": "fill_container",
+              "height": "fill_container",
+              "fill": "$surface",
+              "cornerRadius": 12,
+              "layout": "vertical",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "tnkhI",
+                  "name": "thead5",
+                  "width": "fill_container",
+                  "height": 40,
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "vyfPV",
+                      "name": "th5N",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "qeUQZ",
+                          "name": "th5NT",
+                          "fill": "$text-secondary",
+                          "content": "用户名",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rkBZ5",
+                      "name": "th5R",
+                      "width": 140,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "T7nlV",
+                          "name": "th5RT",
+                          "fill": "$text-secondary",
+                          "content": "角色",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "fWRpB",
+                      "name": "th5S",
+                      "width": 120,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "8Fjv9",
+                          "name": "th5ST",
+                          "fill": "$text-secondary",
+                          "content": "状态",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "wwK7W",
+                      "name": "th5D",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "yXyqE",
+                          "name": "th5DT",
+                          "fill": "$text-secondary",
+                          "content": "创建时间",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "eK9IL",
+                      "name": "th5A",
+                      "width": 80,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "DQmOy",
+                          "name": "th5AT",
+                          "fill": "$text-secondary",
+                          "content": "启用",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BNTwM",
+                  "name": "ur5A",
+                  "width": "fill_container",
+                  "height": 52,
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hWxXn",
+                      "name": "ur5AN",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "hWwzy",
+                          "name": "avatarA",
+                          "width": 30,
+                          "height": 30,
+                          "fill": "$primary-surface",
+                          "cornerRadius": 15,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "pgt8b",
+                              "name": "avatarAT",
+                              "fill": "$primary",
+                              "content": "张",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "dr8AF",
+                          "name": "ur5ANT",
+                          "fill": "$text-primary",
+                          "content": "张三",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jXoMr",
+                      "name": "ur5AR",
+                      "width": 140,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "6Xk9i",
+                          "name": "ur5ARB",
+                          "height": 22,
+                          "fill": "$primary-surface",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Jh6ic",
+                              "name": "ur5ARBT",
+                              "fill": "$primary",
+                              "content": "员工",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "KdTHR",
+                      "name": "ur5AS",
+                      "width": 120,
+                      "height": "fill_container",
+                      "gap": 5,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "fUL5g",
+                          "name": "ur5ASD",
+                          "fill": "$success",
+                          "width": 6,
+                          "height": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "OlLq7",
+                          "name": "ur5AST",
+                          "fill": "$text-secondary",
+                          "content": "已启用",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "8vv2I",
+                      "name": "ur5AD",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "flw7k",
+                          "name": "ur5ADT",
+                          "fill": "$text-secondary",
+                          "content": "2026-04-01",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NFwsn",
+                      "name": "ur5AA",
+                      "width": 80,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "nPYIr",
+                          "name": "toggle5A",
+                          "width": 38,
+                          "height": 22,
+                          "fill": "$primary",
+                          "cornerRadius": 11,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "kUXT6",
+                              "x": 18,
+                              "y": 2,
+                              "name": "toggle5Ad",
+                              "fill": "#FFFFFF",
+                              "width": 18,
+                              "height": 18
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "RtN8I",
+                  "name": "ur5B",
+                  "width": "fill_container",
+                  "height": 52,
+                  "stroke": {
+                    "thickness": {
+                      "bottom": 1
+                    },
+                    "fill": "$border"
+                  },
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "d8wGg",
+                      "name": "ur5BN",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "owpue",
+                          "name": "avatarB",
+                          "width": 30,
+                          "height": 30,
+                          "fill": "#F3E8FF",
+                          "cornerRadius": 15,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JJLpz",
+                              "name": "avatarBT",
+                              "fill": "#7C3AED",
+                              "content": "王",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "gLz8T",
+                          "name": "ur5BNT",
+                          "fill": "$text-primary",
+                          "content": "王坐席",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SqEL7",
+                      "name": "ur5BR",
+                      "width": 140,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "WJWuI",
+                          "name": "ur5BRB",
+                          "height": 22,
+                          "fill": "#F3E8FF",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jiMFk",
+                              "name": "ur5BRBT",
+                              "fill": "#7C3AED",
+                              "content": "坐席",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "xIPlm",
+                      "name": "ur5BS",
+                      "width": 120,
+                      "height": "fill_container",
+                      "gap": 5,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "c5mHB",
+                          "name": "ur5BSD",
+                          "fill": "$success",
+                          "width": 6,
+                          "height": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "pimoP",
+                          "name": "ur5BST",
+                          "fill": "$text-secondary",
+                          "content": "已启用",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "dRC0E",
+                      "name": "ur5BD",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "nsXFN",
+                          "name": "ur5BDT",
+                          "fill": "$text-secondary",
+                          "content": "2026-04-05",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SGwsE",
+                      "name": "ur5BA",
+                      "width": 80,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "eaE0G",
+                          "name": "toggle5B",
+                          "width": 38,
+                          "height": 22,
+                          "fill": "$primary",
+                          "cornerRadius": 11,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "npqFj",
+                              "x": 18,
+                              "y": 2,
+                              "name": "toggle5Bd",
+                              "fill": "#FFFFFF",
+                              "width": 18,
+                              "height": 18
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CHWih",
+                  "name": "ur5C",
+                  "width": "fill_container",
+                  "height": 52,
+                  "padding": [
+                    0,
+                    20
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "oxCtt",
+                      "name": "ur5CN",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 10,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "XxRC1",
+                          "name": "avatarC",
+                          "width": 30,
+                          "height": 30,
+                          "fill": "$surface2",
+                          "cornerRadius": 15,
+                          "layout": "vertical",
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "9QYrh",
+                              "name": "avatarCT",
+                              "fill": "$text-secondary",
+                              "content": "A",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "text",
+                          "id": "vyQNk",
+                          "name": "ur5CNT",
+                          "fill": "$text-primary",
+                          "content": "admin",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "6H9WX",
+                      "name": "ur5CR",
+                      "width": 140,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "3kdTB",
+                          "name": "ur5CRB",
+                          "height": 22,
+                          "fill": "$dark",
+                          "cornerRadius": 6,
+                          "padding": [
+                            0,
+                            8
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "j2Bmb",
+                              "name": "ur5CRBT",
+                              "fill": "#FFFFFF",
+                              "content": "管理员",
+                              "fontFamily": "Inter",
+                              "fontSize": 11,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Xc0ln",
+                      "name": "ur5CS",
+                      "width": 120,
+                      "height": "fill_container",
+                      "gap": 5,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "hJBvs",
+                          "name": "ur5CSD",
+                          "fill": "$success",
+                          "width": 6,
+                          "height": 6
+                        },
+                        {
+                          "type": "text",
+                          "id": "2lSWr",
+                          "name": "ur5CST",
+                          "fill": "$text-secondary",
+                          "content": "已启用",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "3LibR",
+                      "name": "ur5CD",
+                      "width": 160,
+                      "height": "fill_container",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "WQJmL",
+                          "name": "ur5CDT",
+                          "fill": "$text-secondary",
+                          "content": "2026-03-20",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mMZpG",
+                      "name": "ur5CA",
+                      "width": 80,
+                      "height": "fill_container",
+                      "justifyContent": "end",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Kwu42",
+                          "name": "toggle5C",
+                          "width": 38,
+                          "height": 22,
+                          "fill": "$primary",
+                          "cornerRadius": 11,
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "ellipse",
+                              "id": "0sttp",
+                              "x": 18,
+                              "y": 2,
+                              "name": "toggle5Cd",
+                              "fill": "#FFFFFF",
+                              "width": 18,
+                              "height": 18
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "OkjgL",
+      "x": 0,
+      "y": 5000,
+      "name": "S6 数据统计",
+      "clip": true,
+      "width": 1440,
+      "height": 900,
+      "fill": "$bg",
+      "children": [
+        {
+          "type": "frame",
+          "id": "xLUH2",
+          "name": "aside6",
+          "width": 240,
+          "height": "fill_container",
+          "fill": "$surface",
+          "stroke": {
+            "thickness": {
+              "right": 1
+            },
+            "fill": "$border"
+          },
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "DT6yt",
+              "name": "as4Top",
+              "width": "fill_container",
+              "height": 52,
+              "gap": 8,
+              "padding": [
+                0,
+                20
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RgZgz",
+                  "name": "as4LogoCirc",
+                  "width": 26,
+                  "height": 26,
+                  "fill": "$primary",
+                  "cornerRadius": 13,
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zY1tW",
+                      "name": "as4LogoT",
+                      "fill": "#FFFFFF",
+                      "content": "CS",
+                      "fontFamily": "Geist",
+                      "fontSize": 10,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "8cPiU",
+                  "name": "as4SysName",
+                  "fill": "$text-primary",
+                  "content": "智能客服",
+                  "fontFamily": "Geist",
+                  "fontSize": 15,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "KWAl5",
+              "name": "as4Nav",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 2,
+              "padding": [
+                8,
+                12
+              ],
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "vr2Ab",
+                  "name": "nav4i1",
+                  "width": "fill_container",
+                  "height": 38,
+                  "fill": "$surface",
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "E6VtQ",
+                      "name": "n4i1Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "book-open",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "goOoJ",
+                      "name": "n4i1T",
+                      "fill": "$text-secondary",
+                      "content": "知识库",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LRlpl",
+                  "name": "nav4i2",
+                  "width": "fill_container",
+                  "height": 38,
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "h8ibq",
+                      "name": "n4i2Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "users",
+                      "iconFontFamily": "lucide",
+                      "fill": "$text-secondary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "g55nW",
+                      "name": "n4i2T",
+                      "fill": "$text-secondary",
+                      "content": "用户管理",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Om9ie",
+                  "name": "nav4i3",
+                  "width": "fill_container",
+                  "height": 38,
+                  "fill": "$primary-surface",
+                  "cornerRadius": 9,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "chYLx",
+                      "name": "n4i3Icon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "chart-bar",
+                      "iconFontFamily": "lucide",
+                      "fill": "$primary"
+                    },
+                    {
+                      "type": "text",
+                      "id": "kk0RH",
+                      "name": "n4i3T",
+                      "fill": "$primary",
+                      "content": "数据统计",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "2fZ36",
+              "name": "as4Bot",
+              "width": "fill_container",
+              "height": 52,
+              "stroke": {
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "$border"
+              },
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "8tolu",
+                  "name": "as4BotName",
+                  "fill": "$text-primary",
+                  "content": "admin",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "0BijF",
+                  "name": "as4BotOut",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "log-out",
+                  "iconFontFamily": "lucide",
+                  "fill": "$text-secondary"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "aVlqS",
+          "name": "main6",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            40,
+            48
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "3Tv2O",
+              "name": "m6Bar",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lu88d",
+                  "name": "m6Title",
+                  "fill": "$text-primary",
+                  "content": "数据统计",
+                  "fontFamily": "Geist",
+                  "fontSize": 28,
+                  "fontWeight": "700",
+                  "letterSpacing": -1.12
+                },
+                {
+                  "type": "frame",
+                  "id": "4De3e",
+                  "name": "tfRow",
+                  "fill": "$surface",
+                  "cornerRadius": 9,
+                  "stroke": {
+                    "thickness": 1,
+                    "fill": "$border"
+                  },
+                  "gap": 4,
+                  "padding": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Xz9o5",
+                      "name": "tfA",
+                      "height": 28,
+                      "fill": "$dark",
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "sjYJE",
+                          "name": "tfAT",
+                          "fill": "#FFFFFF",
+                          "content": "今日",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "yt9o5",
+                      "name": "tfB",
+                      "height": 28,
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "xhjsR",
+                          "name": "tfBT",
+                          "fill": "$text-secondary",
+                          "content": "近7天",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K7mrP",
+                      "name": "tfC",
+                      "height": 28,
+                      "cornerRadius": 6,
+                      "padding": [
+                        0,
+                        12
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "W3Zqm",
+                          "name": "tfCT",
+                          "fill": "$text-secondary",
+                          "content": "近30天",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "TRCwB",
+              "name": "cards6",
+              "width": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "hTRMi",
+                  "name": "card6A",
+                  "width": "fill_container",
+                  "fill": "$dark",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "SYnp1",
+                      "name": "c6ALbl",
+                      "fill": "#FFFFFF99",
+                      "content": "自助解决率",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "d29hs",
+                      "name": "c6ANum",
+                      "fill": "#FFFFFF",
+                      "content": "78.5%",
+                      "fontFamily": "Geist",
+                      "fontSize": 36,
+                      "fontWeight": "700",
+                      "letterSpacing": -1.44
+                    },
+                    {
+                      "type": "text",
+                      "id": "97Irz",
+                      "name": "c6AChg",
+                      "fill": "#34C759",
+                      "content": "↑ 3.2% 环比上周",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wv6rl",
+                  "name": "card6B",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "nQVzF",
+                      "name": "c6BLbl",
+                      "fill": "$text-secondary",
+                      "content": "转人工率",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "YqniG",
+                      "name": "c6BNum",
+                      "fill": "$text-primary",
+                      "content": "21.5%",
+                      "fontFamily": "Geist",
+                      "fontSize": 36,
+                      "fontWeight": "700",
+                      "letterSpacing": -1.44
+                    },
+                    {
+                      "type": "text",
+                      "id": "L1RlZ",
+                      "name": "c6BChg",
+                      "fill": "$success",
+                      "content": "↓ 3.2% 环比上周",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "4c4Iq",
+                  "name": "card6C",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "QSHnt",
+                      "name": "c6CLbl",
+                      "fill": "$text-secondary",
+                      "content": "总对话数",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "xZJ6D",
+                      "name": "c6CNum",
+                      "fill": "$text-primary",
+                      "content": "1,247",
+                      "fontFamily": "Geist",
+                      "fontSize": 36,
+                      "fontWeight": "700",
+                      "letterSpacing": -1.44
+                    },
+                    {
+                      "type": "text",
+                      "id": "OR0qE",
+                      "name": "c6CChg",
+                      "fill": "$success",
+                      "content": "↑ 156 本周新增",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "HdOsb",
+                  "name": "card6D",
+                  "width": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 8,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "U8xrW",
+                      "name": "c6DLbl",
+                      "fill": "$text-secondary",
+                      "content": "工单量",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal",
+                      "letterSpacing": 0.2
+                    },
+                    {
+                      "type": "text",
+                      "id": "xzPnH",
+                      "name": "c6DNum",
+                      "fill": "$text-primary",
+                      "content": "268",
+                      "fontFamily": "Geist",
+                      "fontSize": 36,
+                      "fontWeight": "700",
+                      "letterSpacing": -1.44
+                    },
+                    {
+                      "type": "text",
+                      "id": "gLoQ3",
+                      "name": "c6DSub",
+                      "fill": "$text-secondary",
+                      "content": "待处理 12 · 处理中 8 · 已结束 248",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "C5uJc",
+              "name": "charts6",
+              "width": "fill_container",
+              "height": "fill_container",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ITfgT",
+                  "name": "bcCard",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WpTh4",
+                      "name": "bcTitle",
+                      "fill": "$text-primary",
+                      "content": "对话趋势",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "j3jCL",
+                      "name": "bcArea",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "gap": 10,
+                      "padding": [
+                        0,
+                        0,
+                        4,
+                        0
+                      ],
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "ZaysT",
+                          "name": "bc1",
+                          "opacity": 0.4,
+                          "width": "fill_container",
+                          "height": 80,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "frame",
+                          "id": "iLF2K",
+                          "name": "bc2",
+                          "opacity": 0.5,
+                          "width": "fill_container",
+                          "height": 115,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "frame",
+                          "id": "JDoDI",
+                          "name": "bc3",
+                          "opacity": 0.4,
+                          "width": "fill_container",
+                          "height": 70,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WRYQ1",
+                          "name": "bc4",
+                          "opacity": 0.7,
+                          "width": "fill_container",
+                          "height": 140,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Tjysg",
+                          "name": "bc5",
+                          "opacity": 0.5,
+                          "width": "fill_container",
+                          "height": 95,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WzF08",
+                          "name": "bc6",
+                          "opacity": 0.9,
+                          "width": "fill_container",
+                          "height": 160,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        },
+                        {
+                          "type": "frame",
+                          "id": "CuMht",
+                          "name": "bc7",
+                          "width": "fill_container",
+                          "height": 130,
+                          "fill": "$primary",
+                          "cornerRadius": 6
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "7fOqg",
+                  "name": "pieCard",
+                  "width": 340,
+                  "height": "fill_container",
+                  "fill": "$surface",
+                  "cornerRadius": 16,
+                  "layout": "vertical",
+                  "gap": 20,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "YoKnp",
+                      "name": "pieTitle",
+                      "fill": "$text-primary",
+                      "content": "填单分类",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "RhK0A",
+                      "name": "pieRing",
+                      "width": "fill_container",
+                      "height": 140,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "s9YwL",
+                          "name": "pieCirc",
+                          "innerRadius": 0.62,
+                          "fill": "$primary",
+                          "width": 110,
+                          "height": 110
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "NL1CR",
+                      "name": "pieLegends",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "6yLKD",
+                          "name": "pl1",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "Vjnoy",
+                              "name": "pl1L",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "ptQ5X",
+                                  "name": "pl1D",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$primary",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "FSJXf",
+                                  "name": "pl1T",
+                                  "fill": "$text-primary",
+                                  "content": "故障类",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "lMejM",
+                              "name": "pl1V",
+                              "fill": "$text-secondary",
+                              "content": "45%",
+                              "fontFamily": "Geist",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "7t3I4",
+                          "name": "pl2",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "0phCi",
+                              "name": "pl2L",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "GOLFf",
+                                  "name": "pl2D",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$primary-light",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "4axaT",
+                                  "name": "pl2T",
+                                  "fill": "$text-primary",
+                                  "content": "权限类",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "tQvSd",
+                              "name": "pl2V",
+                              "fill": "$text-secondary",
+                              "content": "28%",
+                              "fontFamily": "Geist",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SWuhJ",
+                          "name": "pl3",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "igh13",
+                              "name": "pl3L",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "Ronmn",
+                                  "name": "pl3D",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$warning",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "LmXNE",
+                                  "name": "pl3T",
+                                  "fill": "$text-primary",
+                                  "content": "流程类",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "gXFHI",
+                              "name": "pl3V",
+                              "fill": "$text-secondary",
+                              "content": "18%",
+                              "fontFamily": "Geist",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qnLL3",
+                          "name": "pl4",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "v7r8H",
+                              "name": "pl4L",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "PT1MT",
+                                  "name": "pl4D",
+                                  "width": 8,
+                                  "height": 8,
+                                  "fill": "$text-tertiary",
+                                  "cornerRadius": 4
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "FP4Rh",
+                                  "name": "pl4T",
+                                  "fill": "$text-primary",
+                                  "content": "咨询类",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "bH1qg",
+                              "name": "pl4V",
+                              "fill": "$text-secondary",
+                              "content": "9%",
+                              "fontFamily": "Geist",
+                              "fontSize": 13,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "agent-bubble": {
+      "type": "color",
+      "value": "#FFF4E5"
+    },
+    "ai-bubble": {
+      "type": "color",
+      "value": "#F2F2F7"
+    },
+    "bg": {
+      "type": "color",
+      "value": "#F2F2F7"
+    },
+    "border": {
+      "type": "color",
+      "value": "#D1D1D6"
+    },
+    "dark": {
+      "type": "color",
+      "value": "#1D1D1F"
+    },
+    "error": {
+      "type": "color",
+      "value": "#FF3B30"
+    },
+    "primary": {
+      "type": "color",
+      "value": "#4338CA"
+    },
+    "primary-light": {
+      "type": "color",
+      "value": "#6366F1"
+    },
+    "primary-surface": {
+      "type": "color",
+      "value": "#EEF2FF"
+    },
+    "success": {
+      "type": "color",
+      "value": "#34C759"
+    },
+    "surface": {
+      "type": "color",
+      "value": "#FFFFFF"
+    },
+    "text-primary": {
+      "type": "color",
+      "value": "#1D1D1F"
+    },
+    "text-secondary": {
+      "type": "color",
+      "value": "#86868B"
+    },
+    "text-tertiary": {
+      "type": "color",
+      "value": "#C7C7CC"
+    },
+    "warning": {
+      "type": "color",
+      "value": "#FF9F0A"
+    },
+    "border-subtle": {
+      "type": "color",
+      "value": "#F0F0F5"
+    },
+    "surface-2": {
+      "type": "color",
+      "value": "#FAFAFA"
+    },
+    "user-bubble": {
+      "type": "color",
+      "value": "#4338CA"
+    },
+    "border-strong": {
+      "type": "color",
+      "value": "#AEAEB2"
+    },
+    "surface2": {
+      "type": "color",
+      "value": "#F2F2F7"
+    }
+  }
+}

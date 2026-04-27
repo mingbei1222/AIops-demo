@@ -1,0 +1,69 @@
+# ===== System =====
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ===== Editor / IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== Secrets =====
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== Node / Frontend =====
+node_modules/
+.pnp
+.pnp.js
+dist/
+dist-ssr/
+*.local
+.cache/
+.vite/
+
+# ===== Database =====
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ===== Logs =====
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Coverage / test =====
+coverage/
+.coverage
+htmlcov/
+.tox/
+
+# ===== Cursor / 工作笔记（不参与版本管理） =====
+.output/bug_fix/
+*.human
